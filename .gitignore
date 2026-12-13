@@ -1,0 +1,18 @@
+# MATLAB / Simulink generated files
+slprj/
+*.slxc
+*.slx.autosave
+*.mdl.autosave
+*.asv
+*.m~
+*.autosave
+
+# MATLAB editor / operating system files
+*.mex*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary exports
+*.tmp
+*.bak
